@@ -1,0 +1,9 @@
+[package]
+name = "bloom-rust-utils"
+version = "1.0.0"
+edition = "2021"
+authors = ["Nithin Selvaraj"]
+description = "A blazingly fast Rust CLI developer utility for the Bloom Circular Economy, calculating portion forecasting safety buffers and environmental carbon offsets."
+
+[dependencies]
+# We keep it dependency-free for ultra-fast compilation!
